@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Our App + Web dev",
+    "link": "https://shrinakul.github.io/Portfolio/",
+    "image": "./Shri.png",
+    "paragraph": "A great all round dev"
+  },
+  {
+    "name": "Our Game dev",
+    "link": "https://www.roblox.com/users/2885231230/profile",
+    "image": "./StopSign.png",
+    "paragraph": "!Our game dev does not have a portfolio yet - sends you to his roblox studio accout!"
+  }
+]
